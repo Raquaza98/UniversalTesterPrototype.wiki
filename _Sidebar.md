@@ -3,4 +3,4 @@
 ## Components
 * [Main frame](https://github.com/Raquaza98/UniversalTesterPrototype/wiki/Main-frame)
 * [Listener](https://github.com/Raquaza98/UniversalTesterPrototype/wiki/Listener)
-* Reporter
+* [Reporter](https://github.com/Raquaza98/UniversalTesterPrototype/wiki/Reporter)
