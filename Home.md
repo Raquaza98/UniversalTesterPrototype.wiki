@@ -14,7 +14,7 @@ After specifying the program to test and the time of the test, this program will
 
 ### Will it damage my pc?
 
-Since it uses SIGAR's API and the code doesn't allow infinite cycles or any heavy exploitable bugs (as long as java doesn't have any), the most damage it will do it's to itself, since it will shoutdown or stop working if something goes wrong.
+Since it uses SIGAR's API and the code doesn't allow infinite cycles or any heavy exploitable bugs (as long as java doesn't have any), the most damage it will do it's to itself, since it will shutdown or stop working if something goes wrong.
 
 ### Can I copy the code?
 
