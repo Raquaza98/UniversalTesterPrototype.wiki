@@ -6,7 +6,7 @@ Each Class has a link to the respective java documentation
 
 ## Language
 
-I've used java on the version <> with also the use of the Swing library for the GUI
+I've used java on the version 8 update 111 (build 1.8.0_111-b14) with also the use of the Swing library for the GUI
 
 ### Classes
 
