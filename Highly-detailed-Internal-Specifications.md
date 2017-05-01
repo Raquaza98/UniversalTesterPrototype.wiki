@@ -2,6 +2,8 @@
 
 In this page I will showcase most internal components used in the program, mostly libraries, and what they were used for
 
+Each Class has a link to the respective java documentation
+
 ## Language
 
 I've used java on the version <> with also the use of the Swing library for the GUI
@@ -10,39 +12,39 @@ I've used java on the version <> with also the use of the Swing library for the 
 
 I've used multiple native java functions mostly in the [MainFrame.java](https://github.com/Raquaza98/UniversalTesterPrototype/blob/master/src/MainFrame.java) file for control of format types or creation of saves
 
-* java.sql.*
+* [java.sql.*](https://docs.oracle.com/javase/8/docs/api/java/sql/package-summary.html)
 
 This library is responsible for sending sql commands to a DB
 
-* java.awt.Desktop
+* [java.awt.Desktop](https://docs.oracle.com/javase/8/docs/api/java/awt/Desktop.html)
 
 This library was used to create the settings window and controlling its behaviour
 
-* java.io.*
+* [java.io.*](https://docs.oracle.com/javase/8/docs/api/java/io/package-summary.html)
 
 Library used to control IO flow
 
-* java.net.*
+* [java.net.*](https://docs.oracle.com/javase/8/docs/api/java/net/package-summary.html)
 
-Library for Url functions such as opening a web page, used to create the help button on the ? menu
+Library for Url functions such as opening a web page or creating web sockets, used to create the help button on the ? menu
 
-* java.util.StringTokenizer
+* [java.util.StringTokenizer](https://docs.oracle.com/javase/8/docs/api/java/util/StringTokenizer.html)
 
 Library for using the StringTokenizer, an utility to divide strings in arrays, used to read the saved files
 
-* java.swing.JFileChooser
+* [java.swing.JFileChooser](https://docs.oracle.com/javase/8/docs/api/javax/swing/JFileChooser.html)
 
 Library for choosing the file to test
 
-* java.text.SimpleDateFormat + java.util.Calendar
+* [java.text.SimpleDateFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html) + [java.util.Calendar](https://docs.oracle.com/javase/8/docs/api/java/util/Calendar.html)
 
 Functions to create a time stamp format for saving the start and end of the test
 
-* java.util.logging.*
+* [java.util.logging.*](https://docs.oracle.com/javase/8/docs/api/java/util/logging/package-summary.html)
 
 Libraries used to show error logs
 
-* java.awt.*
+* [java.awt.*](https://docs.oracle.com/javase/8/docs/api/java/awt/package-summary.html)
 
 Library used to graph improvements
 
