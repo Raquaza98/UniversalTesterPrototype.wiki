@@ -14,6 +14,8 @@ On project libre I've created a file that shows different graphs for it, such as
 
 On Github I've planned phase 2 and 3 and specified for each the elements to implement in those phases to help me develop this program in a sequence
 
+I will show some parts of the project in this page, but you can download the full file [here](https://github.com/Raquaza98/UniversalTesterPrototype/raw/Wiki/Wiki%20resources/Universal%20Tester.pod)
+
 # Project Planning
 
 The planning for any program based project is divided into 5 phases : planning, design, implementation, deployement and maintenance
@@ -30,6 +32,8 @@ In this project the planning was divided in 4 activities:
 * Selection critical elements
 * Creation PID
 
+![gantt1](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/gantt1.PNG)
+
 ## Design
 
 This phase creates the work plan for the project. After the planning where the project is considered viable and starts the work, this phase plans the work to create and maintain the program throught its life
@@ -38,6 +42,8 @@ In this project the design was divided in 3 activities:
 * Selection VCS
 * Selection work ambient
 * Selection work flow
+
+![gantt2](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/gantt2.PNG)
 
 ## Implementation
 
@@ -52,6 +58,8 @@ This phase was divided in 5 activities:
 * 3rd cycle
 * Final relation
 
+![gantt3](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/gantt3.PNG)
+
 ## Deployement
 
 This phases is to distribute the final product to the public or to the stockholders.
@@ -60,6 +68,8 @@ Since this project was made to help testers in their work, it's open to everyone
 The project has 2 activities:
 * Finishing wiki
 * Create final document
+
+![gantt4](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/gantt4.PNG)
 
 ## Maintenance
 
@@ -70,5 +80,6 @@ The project has 2 activities:
 * Possible improvement
 * Fixing errrors/bugs
 
+![gantt5](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/gantt5.PNG)
 
 
