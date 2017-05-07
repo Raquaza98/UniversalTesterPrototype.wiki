@@ -82,4 +82,6 @@ The project has 2 activities:
 
 ![gantt5](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/gantt5.PNG)
 
+## Responsabilities table
 
+![TabRes](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/TabRes.PNG)
