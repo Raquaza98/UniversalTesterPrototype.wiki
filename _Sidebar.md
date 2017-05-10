@@ -5,6 +5,7 @@
 [Quick Tutorial](https://github.com/Raquaza98/UniversalTesterPrototype/wiki/Quick-Usage-Tutorial)  
 ### Inside the program - How it was made
 [Planning](https://github.com/Raquaza98/UniversalTesterPrototype/wiki/Planning-style)  
+[PID](https://github.com/Raquaza98/UniversalTesterPrototype/wiki/PID-of-the-project)    
 [Architecture](https://github.com/Raquaza98/UniversalTesterPrototype/wiki/High-Level-Architecture)  
 [Classes and libraries](https://github.com/Raquaza98/UniversalTesterPrototype/wiki/Highly-detailed-Internal-Specifications)
 ### Sources
