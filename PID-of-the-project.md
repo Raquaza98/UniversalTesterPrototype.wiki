@@ -40,4 +40,6 @@ Not many risks are involved in this project, the only problems are time and bugs
 
 In the project the checking is constant and there are a few milestone, usually around the end or start of a phase
 
-# Conclusion
+## Table of costs and time
+
+![TabCosts&Time](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/TabTime%26Cost.PNG)
