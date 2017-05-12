@@ -85,3 +85,7 @@ The project has 2 activities:
 ## Responsabilities table
 
 ![TabRes](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/TabRes.PNG)
+
+## Cost and time table, also featured in the PID file
+
+![TabCosts&Time](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/TabTime%26Cost.PNG)
