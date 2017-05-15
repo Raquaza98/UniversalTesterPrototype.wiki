@@ -38,10 +38,11 @@ In this project the planning was divided in 4 activities:
 
 This phase creates the work plan for the project. After the planning where the project is considered viable and starts the work, this phase plans the work to create and maintain the program throught its life
 
-In this project the design was divided in 3 activities:
+In this project the design was divided in 4 activities:
 * Selection VCS
 * Selection work ambient
 * Selection work flow
+* Preparation work ambient
 
 ![gantt2](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/gantt2.PNG)
 
@@ -51,8 +52,7 @@ In this phase the program is created; depending on how the project is planned, d
 In particular, on this one I've used a improvement style where the projects starts with a first analysis, design, implementation and relation on a small prototype and using the same procedures the prototype goes trought a second cycle of the aboved mentioned phases, improving every cycle until the final product shows.
 This project had 3 cycles and 2 of them are visible on the project tab on Github
 
-This phase was divided in 5 activities:
-* Preparation work ambient
+This phase was divided in 4 activities:
 * 1st cycle
 * 2nd cycle
 * 3rd cycle
