@@ -82,10 +82,16 @@ The project has 2 activities:
 
 ![gantt5](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/gantt5.PNG)
 
-## Responsabilities table
+## Description table for each phase
 
-![TabRes](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/TabRes.PNG)
+![TabDesc](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/TabDesc.PNG)
 
 ## Cost and time table, also featured in the PID file
 
 ![TabCosts&Time](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/TabTime%26Cost.PNG)
+
+## Responsabilities table
+
+![TabRes](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/TabRes.PNG)
+
+
