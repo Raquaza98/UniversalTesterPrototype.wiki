@@ -34,7 +34,11 @@ Since the project was made cost free, the only cost required was time. For creat
 
 ## Risk analysis
 
-Not many risks are involved in this project, the only problems are time and bugs
+Most of the risks come from time management of the whole project, meaning that even if the risk is low, some procedures have to be active
+
+In this project's case, there is a constant check on the time remaining for the closing of the project
+
+An other problem that's common during any developement phase is bugs; since this is a little project, there should be few bugs that'll took little time to fix.
 
 ## Checking
 
