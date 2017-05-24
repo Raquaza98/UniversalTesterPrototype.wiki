@@ -8,6 +8,20 @@ Each Class has a link to the respective java documentation
 
 I've used java on the version 8 update 111 (build 1.8.0_111-b14) with also the use of the Swing library for the GUI
 
+### Blocks specifications
+
+* 1st block
+
+As specified before, this block holds all the functions that allow the start of the 2nd and 3rd block. As such it also has functions to control the data it passes around, like sql instructions and time for testing; It will also have the code to host the settings window and the timer required for the test. In addition, it will also have codes to save any log of the tests (in particular name of the file tested, the time selected and the start and end time) and also to save the settings of the program.
+
+* 2nd block
+
+This block interfaces with the sigar api, allowing it to gather system infos; this class will have a main function that after registering the selected application starting, it will gather cpu and ram informations (and also converting them) every second and store them in a file; when the test ends, the program will notify the 1st block that the test has ended to save the test informations
+
+* 3rd block
+
+This block, given a test file, will visualize the result of the test in graph format; it will also have buttons to reload the graphs and switch from the total registered amount of ram and cpu to the graph of the program usage; also, multiple reporters can be opened at the same time, making comparing much easier
+
 ### Classes
 
 I've used multiple native java functions mostly in the [MainFrame.java](https://github.com/Raquaza98/UniversalTesterPrototype/blob/master/src/MainFrame.java) file for control of format types or creation of saves
