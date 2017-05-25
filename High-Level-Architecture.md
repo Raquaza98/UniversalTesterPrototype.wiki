@@ -20,3 +20,5 @@ At the end of the test, all the data about the system usage when the program is 
 
 When this block is called, given the right file name, it will read the file that has information about the test (system RAM and CPU usage) and it shall convert the data in graphs that the user can easily read.  
 It will also give additional information of the test such as average usage of RAM and CPU to the user.
+
+![Visualization of the blocks](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/High%20arch%20draw.png)
