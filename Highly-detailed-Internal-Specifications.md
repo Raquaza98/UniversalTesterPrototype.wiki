@@ -22,6 +22,8 @@ This block interfaces with the sigar api, allowing it to gather system infos; th
 
 This block, given a test file, will visualize the result of the test in graph format; it will also have buttons to reload the graphs and switch from the total registered amount of ram and cpu to the graph of the program usage; also, multiple reporters can be opened at the same time, making comparing much easier
 
+![Low Arch](https://github.com/Raquaza98/UniversalTesterPrototype/blob/Wiki/Wiki%20resources/Low%20arch%20draw.png)
+
 ### Classes
 
 I've used multiple native java functions mostly in the [MainFrame.java](https://github.com/Raquaza98/UniversalTesterPrototype/blob/master/src/MainFrame.java) file for control of format types or creation of saves
